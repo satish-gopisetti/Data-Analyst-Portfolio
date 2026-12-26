@@ -25,11 +25,11 @@ My portfolio features practical data analytics projects developed using real-wor
 
 | Project | Tools | Status |
 |---|---|---|
-| AdventureWorks Sales Analysis | MySQL, Power BI, DAX | In Progress|
+| AdventureWorks Sales Analysis | MySQL, Power BI, DAX | Completed |
 | Airbnb Data Analysis | Python, Pandas | Planned |
 | Bank Customer Churn Analysis | Excel | Planned |
 
-*Projects will be published here after completion and review.*
+*Project repositories include documentation, analysis files and supporting dashboard screenshots.*
 
 ## 🎯 What I Focus On
 
