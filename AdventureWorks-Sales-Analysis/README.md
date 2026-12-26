@@ -84,3 +84,19 @@ Repository documentation and project files are being organised for publication.
 ---
 
 This project demonstrates practical application of SQL, data analysis, business intelligence, DAX and interactive data visualisation.
+---
+
+## Dashboard Preview
+
+### 1. Sales Overview
+![Sales Overview](01-Overview.png)
+
+### 2. Product Performance
+![Product Performance](02-Product-Performance.png)
+
+### 3. Regional Sales & Returns
+![Regional Sales and Returns](03-Regional-Analysis.png)
+
+### 4. Customer Insights
+![Customer Insights](04-Customer-Insights.png)
+
